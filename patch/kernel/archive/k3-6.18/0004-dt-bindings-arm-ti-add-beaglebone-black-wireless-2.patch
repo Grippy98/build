@@ -1,0 +1,18 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Andrei Aldea <andrei1998@gmail.com>
+Date: Mon, 14 Dec 2026 12:42:47 -0600
+Subject: [PATCH] dt-bindings: arm: ti: Add BeagleBone Black Wireless 2
+
+Document the AM6254 board compatible string.
+---
+ Documentation/devicetree/bindings/arm/ti/k3.yaml | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/Documentation/devicetree/bindings/arm/ti/k3.yaml b/Documentation/devicetree/bindings/arm/ti/k3.yaml
+index e5f01182da7b..ccb9ba27a1cc 100644
+--- a/Documentation/devicetree/bindings/arm/ti/k3.yaml
++++ b/Documentation/devicetree/bindings/arm/ti/k3.yaml
+@@ -64,2 +64,3 @@ properties:
+               - beagle,am625-beagleplay
++              - beagle,am6254-bbw2
+               - ti,am625-sk
